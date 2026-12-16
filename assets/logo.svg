@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="36" fill="#cfe3dd"/>
+  <circle cx="120" cy="120" r="96" fill="#eafaf1" stroke="#7fb3a3" stroke-width="8"/>
+  <circle cx="120" cy="120" r="80" fill="#f4e9c8" stroke="#d9c48a" stroke-width="3"/>
+  <circle cx="82" cy="84" r="20" fill="#2e9e5b" stroke="#1e6b3c" stroke-width="4"/>
+  <circle cx="74" cy="76" r="7" fill="#a9dfbf"/>
+  <circle cx="156" cy="96" r="15" fill="#2e9e5b" stroke="#1e6b3c" stroke-width="4"/>
+  <circle cx="150" cy="90" r="5" fill="#a9dfbf"/>
+  <circle cx="104" cy="150" r="13" fill="#9a938a" stroke="#6e675e" stroke-width="3"/>
+  <line x1="97" y1="143" x2="111" y2="157" stroke="#6e675e" stroke-width="3"/>
+  <line x1="111" y1="143" x2="97" y2="157" stroke="#6e675e" stroke-width="3"/>
+  <circle cx="160" cy="156" r="17" fill="#2e9e5b" stroke="#1e6b3c" stroke-width="4"/>
+  <text x="120" y="128" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#14532d">736</text>
+  <ellipse cx="84" cy="56" rx="42" ry="14" fill="#ffffff" opacity="0.45" transform="rotate(-24 84 56)"/>
+</svg>
