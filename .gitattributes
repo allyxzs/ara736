@@ -1,0 +1,5 @@
+*.go linguist-language=Go
+bin/ara736 linguist-language=Go
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.json linguist-detectable=false
